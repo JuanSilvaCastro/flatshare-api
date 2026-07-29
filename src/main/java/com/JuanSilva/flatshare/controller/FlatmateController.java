@@ -1,6 +1,6 @@
 package com.JuanSilva.flatshare.controller;
 
-import com.juansilva.flatshare.model.Flatmate;
+import com.JuanSilva.flatshare.model.Flatmate;
 import com.JuanSilva.flatshare.repository.FlatmateRepository;
 import org.springframework.web.bind.annotation.*;
 
