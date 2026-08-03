@@ -1,4 +1,4 @@
-package com.JuanSilva.flatshare.model;
+package com.api.flatshare.model;
 
 import jakarta.persistence.*;
 
@@ -9,8 +9,13 @@ public class Flatmate {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @Column(unique = true, nullable = true)
+    private Long secondaryId;
+
+    @Column(unique = true)
     private String name;
     private String email;
+    private Double balance = 0.0;
 
     public Flatmate() {}
 
@@ -20,4 +25,8 @@ public class Flatmate {
     public void setName(String name) { this.name = name; }
     public String getEmail() { return email; }
     public void setEmail(String email) { this.email = email; }
+    public Double getBalance() {return  balance;}
+    public void setBalance(Double balance) {this.balance = balance;}
+    public Long getSecondaryId() {return secondaryId;}
+    public void setSecondaryId(Long secondaryId) { this.secondaryId = secondaryId;}
 }

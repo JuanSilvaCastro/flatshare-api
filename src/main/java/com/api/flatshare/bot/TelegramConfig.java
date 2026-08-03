@@ -1,4 +1,4 @@
-package com.JuanSilva.flatshare.bot;
+package com.api.flatshare.bot;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

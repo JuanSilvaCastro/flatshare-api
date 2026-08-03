@@ -1,7 +1,7 @@
-package com.JuanSilva.flatshare.controller;
+package com.api.flatshare.controller;
 
-import com.JuanSilva.flatshare.model.Flatmate;
-import com.JuanSilva.flatshare.repository.FlatmateRepository;
+import com.api.flatshare.model.Flatmate;
+import com.api.flatshare.repository.FlatmateRepository;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -18,11 +18,11 @@ public class FlatmateController {
 
     @GetMapping
     public List<Flatmate> getAllFlatmates() {
-        return repository.findAll(); // Busca en la base de datos y devuelve la lista
+        return repository.findAll();
     }
 
     @PostMapping
     public Flatmate createFlatmate(@RequestBody Flatmate flatmate) {
-        return repository.save(flatmate); // Lo guarda en la BD
+        return repository.save(flatmate);
     }
 }

@@ -1,4 +1,4 @@
-package com.JuanSilva.flatshare.model;
+package com.api.flatshare.model;
 
 import jakarta.persistence.*;
 

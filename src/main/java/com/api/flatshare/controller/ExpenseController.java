@@ -1,8 +1,8 @@
-package com.JuanSilva.flatshare.controller;
+package com.api.flatshare.controller;
 
 
-import com.JuanSilva.flatshare.model.Expense;
-import com.JuanSilva.flatshare.repository.ExpenseRepository;
+import com.api.flatshare.model.Expense;
+import com.api.flatshare.repository.ExpenseRepository;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 

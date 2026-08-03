@@ -1,4 +1,4 @@
-package com.JuanSilva.flatshare;
+package com.api.flatshare;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

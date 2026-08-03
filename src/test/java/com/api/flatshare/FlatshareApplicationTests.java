@@ -1,4 +1,4 @@
-package com.JuanSilva.flatshare;
+package com.api.flatshare;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
