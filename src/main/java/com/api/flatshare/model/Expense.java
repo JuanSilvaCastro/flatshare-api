@@ -16,7 +16,15 @@ public class Expense {
     @JoinColumn(name = "flatmate_id")
     private Flatmate flatmate;
 
-    public Expense() {}
+    protected Expense() {
+    }
+
+
+    public Expense(Double amount, String description, Flatmate flatmate) {
+        this.amount = amount;
+        this.description = description;
+        this.flatmate = flatmate;
+    }
 
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
